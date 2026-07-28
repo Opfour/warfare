@@ -2,7 +2,7 @@
 
 ![Warfare Logo](assets/warfare.logo.png)
 
-A modern remake of **Warfare 1.0** (1995) by Carric Moor Games. Turn-based hex strategy with city management, unit recruitment, tactical combat, and AI opponents — playable in the browser or as a standalone Windows desktop app.
+A modern remake of **Warfare 1.0** (1995) by Carric Moor Games. Turn-based hex strategy with city management, unit recruitment, tactical combat, and AI opponents — playable in any modern browser on Windows, macOS, or Linux. A standalone desktop app is also available for Windows.
 
 ## Play
 
@@ -114,9 +114,13 @@ warfare/
     └── src/main.rs         # Rust entry point
 ```
 
-## Desktop Build (Windows)
+## Desktop Builds
 
-The game runs as a standalone Windows application via [Tauri](https://tauri.app). The .exe is 3.3MB — all JS, CSS, and HTML are embedded inside. Uses WebView2 (built into Windows 10/11).
+The game can be packaged as a standalone desktop application via [Tauri](https://tauri.app). All JS, CSS, and HTML are embedded inside a native window — no browser needed. Currently only Windows builds are distributed, but Tauri supports macOS and Linux targets as well (contributions welcome).
+
+### Windows
+
+The .exe is ~3.3MB, using WebView2 (built into Windows 10/11).
 
 **Prerequisites:** Rust 1.89+, `cargo-tauri`, `cargo-xwin` (for cross-compilation from Linux)
 
